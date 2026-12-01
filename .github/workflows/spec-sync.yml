@@ -23,7 +23,7 @@ jobs:
 
       # Installs Go, Python, uv and the dev tools pinned in mise.toml.
       - name: Install toolchain
-        uses: jdx/mise-action@f5be966e4a917d54244728e6a5fdcd1d93a35e6c  # v5.2.6
+        uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92  # v5.5.0
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
 
